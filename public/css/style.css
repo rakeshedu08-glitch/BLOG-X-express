@@ -1,0 +1,163 @@
+*{
+    margin : 0 ;
+    padding : 0 ; 
+}
+body{
+    background-color: rgb(39, 39, 39);
+    color : white;
+}
+
+#headerdiv{
+    height : 10vh;
+    width  : 99vw;
+    background-color: black;
+    border: 1.5px solid white;
+    border-radius: 20px;
+    margin-left: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position : fixed;
+    top : 0px;
+}
+#blogx{
+  font-family: "Train One", system-ui;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 1.5rem;
+}
+
+#maindiv{                          
+    height : 100vh;
+    background-color: rgb(0, 0, 0);
+    border-radius: 10px;
+    margin-top: 100px;
+    padding : 10px;
+    display: grid;
+    grid-template-columns: repeat( 3 , 1fr);
+    grid-gap: 30px;
+    /* justify-items: center;
+    align-items: center; */
+
+    
+}
+.carddiv{
+    height: 400px;
+    border: 1.2px solid white;
+    border-radius: 15px;
+    background-color: rgb(9, 9, 9);
+    padding: 9px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+.carddiv:hover{
+    box-shadow: 3px 3px 70px rgb(0, 47, 255);
+}
+
+.imagediv{
+    height: 57%;
+    border: 0.8px solid white;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.imagediv img {
+    height: 100%;
+    width : 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.cardbody{
+    height: 40%;
+    border: 0.8px solid white;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center;
+    align-items: center; */
+}
+.title{
+    height : 40%;
+    text-align: center;
+    text-decoration: underline;
+    font-family: "Almendra SC", serif;
+  font-weight: 400;
+  font-style: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.manipulate{
+    height: 60%;
+    padding:5px;
+}
+.username{
+    height: 50%;
+      font-family: "Concert One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.threebuttons{
+    height : 50%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.formbutton{
+    display: inline-block;
+}
+.buttonseepost{
+    width: 120px;
+    height: 30px;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    
+}
+.buttonseepost:hover{
+    box-shadow: 2px 2px 30px rgb(103, 129, 244);
+}
+
+.buttonupdate{
+    width: 120px;
+    height: 30px;
+    border-radius: 5px;
+    font-size: 1.2rem;
+}
+.buttonupdate:hover{
+    box-shadow: 2px 2px 30px rgb(22, 253, 1);
+}
+
+.buttondelete{
+    width: 120px;
+    height: 30px;
+    border-radius: 5px;
+    font-size: 1.2rem;
+}
+.buttondelete:hover{
+    box-shadow: 2px 2px 30px rgb(250, 1, 1);
+}
+
+#newpost{
+    height: 400px;
+    border: 1.2px solid white;
+    border-radius: 15px;
+    background-color: rgb(32, 32, 32);
+    padding: 9px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#addicon{
+   border-radius: 15px;
+   transform: scale(0.5);
+}
+#addicon:hover{
+   box-shadow: 2px 2px 30px rgb(245, 245, 247);
+}

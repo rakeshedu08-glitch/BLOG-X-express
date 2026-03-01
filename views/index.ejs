@@ -1,0 +1,49 @@
+<%- include("./includes/header.ejs") %>
+<body>
+    <!-- header -->
+    <header>
+        <nav>
+            <div id="headerdiv">
+                <div id="blogx">
+                    <h1>BLOG'X</h1>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- main -->
+
+    <main>
+        <div id="maindiv">
+            <% for(post of posts) { %>
+            <div class="carddiv">
+                <div class="imagediv">
+                    <img src="<%=post.img %>" alt="img">
+                </div>
+                <div class="cardbody">
+                    <div class="title">
+                        <h1><%=post.title %></h1>
+                    </div>
+                    <div class="manipulate">
+                        <div class="username">
+                            <h2>Username : @<%=post.username %></h2>
+                        </div>
+                        <div class="threebuttons">
+                            <form action="http://localhost:3000/posts/<%=post.id %>" class="formbutton" method="get"> <button class="buttonseepost">See Post</button> </form>
+                            <form action="http://localhost:3000/posts/update/<%=post.id %>" class="formbutton"> <button class="buttonupdate">Update</button> </form>
+                            <form action="http://localhost:3000/posts/delete/<%=post.id %>?_method=DELETE" class="formbutton" method="post"> <button class="buttondelete">Delete</button> </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <% } %>
+            
+            <div id="newpost">
+                <a href="http://localhost:3000/posts/new"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCvaV7ggs_vvBm8y92zRFxrS92JYdiclY_2A&s" alt="img" id="addicon"></a>
+            </div>
+        </div>
+    
+    </main>
+    <!-- <script src="/js/app.js"></script> -->
+</body>
+</html>
